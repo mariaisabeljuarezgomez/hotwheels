@@ -22,7 +22,7 @@ app.get('/api/catalog',(_req,res)=>{res.set('Cache-Control','no-store');res.json
 app.post('/api/quote',(req,res)=>{
   const {products,settings}=store.catalog();
   const items=req.body?.items;
-  if(!Array.isArray(items)||!items.length||items.length>60)return res.status(400).json({error:'Choose at least one item.'});
+  if(!Array.isArray(items)||!items.length||items.length>100)return res.status(400).json({error:'Choose between 1 and 100 items.'});
   const lines=[],seen=new Set(),quantities=new Map();
   for(const item of items){
     if(!item||typeof item!=='object')return res.status(400).json({error:'Please check your item.'});
