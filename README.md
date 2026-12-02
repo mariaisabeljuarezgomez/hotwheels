@@ -15,7 +15,7 @@ Open http://localhost:3000, or set PORT to an unused port. No database, account 
 
 ## Included
 
-- Responsive collector showroom, searchable/filterable/sortable catalog and 37 sample listings: 34 vehicles (33 Hot Wheels, one GreenLight) and three collector essentials.
+- Responsive collector showroom, searchable/filterable/sortable catalog and 67 sample listings: 64 vehicles (63 Hot Wheels, one GreenLight) and three collector essentials.
 - Original photographs optimized into WebP; optional, compressed silent cut of the original film.
 - Product galleries, apparel options, persistent device-local shortlist and bag.
 - Preview checkout with server-authoritative sample subtotals and proposed $6.95/free-at-$100 shipping in integer cents; tax remains uncalculated.
@@ -54,6 +54,12 @@ The original `C:\WebsiteProject\HOT WHEELS` folder was reviewed read-only. Its 2
 Customer-care and legal pages now contain full, clearly marked example operating terms: contiguous-US launch scope, proposed handling/delivery estimates, example shipping threshold, 14-day return requests, inspection/refund process, condition disclosure and data-handling boundaries. These are not active promises from Tim. Contact details, final business identity, inventory, media rights, tax handling and policies require approval before live sales. Delivery drafting was checked against the FTC internet-order merchandise guidance linked on the Shipping page.
 
 ## Garage Admin
+
+### Additional supplied archive
+
+Thirty further individual Hot Wheels examples were selected from the saved catalog in `C:\WebsiteProject\HOTWHEELS 2`. Their 33 matching photographs are optimized local WebP files, with source hashes and edition/price references in `CATALOG_PROVENANCE.json`. Descriptions are original; saved snapshot prices remain illustrative. Source card-condition notes are retained, while another seller's stock claims, purchase limits and policies are excluded.
+
+The versioned release in `data/catalog-releases/` adds those products once to existing persistent stores. It snapshots the previous state and preserves existing product edits, accounts, settings and stable links. Reopening the service does not re-add imported items an owner subsequently removes. New installations receive the complete catalog.
 
 Open `/admin`. The first owner uses a privately supplied one-time setup link and chooses their own username/password. There is no public registration and no shared default password. Owner recovery codes and 24-hour single-use team invitations avoid dependence on an unconfigured email service. Owners control accounts and backup/restore; editors manage products, media, pages and presentation.
 

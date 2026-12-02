@@ -503,5 +503,743 @@
     "sourceImages": [
       "HOT_WHEELS_IMAGES/IMG_03051d3c.jpg"
     ]
+  },
+  {
+    "id": "hw2-9054046355715",
+    "name": "2024 Toyota Tacoma TRD Pro — Boulevard #128",
+    "brand": "Hot Wheels",
+    "sku": "JBL08",
+    "category": "Trucks & Off-Road",
+    "scale": "1:64",
+    "priceCents": 1200,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9054046355715",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2025-boulevard-2024-toyota-tacoma-trd-pro",
+    "sourceTitle": "Hot Wheels 2025 Boulevard 2024 Toyota Tacoma TRD PRO #128",
+    "sourceConditionNotes": "1/64 Scale SKU: JBL08 International Stickers on the Back of the Card backs",
+    "sourceImages": [
+      {
+        "sourceFile": "9054046355715-48345806602499-86f12ba869787ab6.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_9775.jpg?v=1755010974",
+        "sha256": "27843f911205dd79f706813a4c41308f5c1dc4a2b079426c8d54d62bf5101ab9",
+        "output": "/storefront/media/hw2-9054046355715-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9846628548867",
+    "name": "2024 Jeep Gladiator — Elite 64 Mod Shop",
+    "brand": "Hot Wheels",
+    "sku": "HWR96",
+    "category": "RLC & Elite 64",
+    "scale": "1:64",
+    "priceCents": 3500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9846628548867",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-rlc-exclusive-elite-64-mod-shop-24-jeep-gladiator",
+    "sourceTitle": "Hot Wheels 2026 RLC Exclusive Elite 64 Mod Shop '24 Jeep Gladiator",
+    "sourceConditionNotes": "1/64 Scale SKU: HWR96",
+    "sourceImages": [
+      {
+        "sourceFile": "9846628548867-56055966630147-7f38c6e9df5a0d58.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_9097.heic?v=1796059604",
+        "sha256": "643ba3db48e3897e4729ddc587d2722e673b015746de8a41e3109ef43bdd8221",
+        "output": "/storefront/media/hw2-9846628548867-0.webp"
+      },
+      {
+        "sourceFile": "9846628548867-56055966662915-68423093b69bca7c.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_9096_42b034ed-d48a-480f-a27c-4c563e9af73b.jpg?v=1796059604",
+        "sha256": "6e206f963b6ecd5cfa6d4d3a35d7745c4a81de5bcbb7ce108dd0485e9eb119b4",
+        "output": "/storefront/media/hw2-9846628548867-1.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9810389565699",
+    "name": "1969 Nissan Skyline Van — Pantone",
+    "brand": "Hot Wheels",
+    "sku": "JKY59",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 700,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9810389565699",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-silver-series-pantone-69-nissan-skyline-van",
+    "sourceTitle": "Hot Wheels 2026 Silver Series Pantone ’69 Nissan Skyline Van",
+    "sourceConditionNotes": "Limit 2 Per Customer Online Only If you place multiple orders Even from different profiles, All Orders will be cancelled - No Exceptions. 1/64 Scale SKU: JKY59 Cards are Curved/Wavy",
+    "sourceImages": [
+      {
+        "sourceFile": "9810389565699-55674130923779-6124ba813d4349de.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5927_1ec72c3a-34d3-4035-8a0d-88372279a86f.jpg?v=1794853488",
+        "sha256": "e6cf6092ae9cc418ff6b83231ccb364ca0c01564f45db3174d5a4a6710250e6b",
+        "output": "/storefront/media/hw2-9810389565699-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9810388844803",
+    "name": "Porsche 911 Turbo 3.6 (964) — Pantone",
+    "brand": "Hot Wheels",
+    "sku": "JKY56",
+    "category": "European Icons",
+    "scale": "1:64",
+    "priceCents": 700,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9810388844803",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-silver-series-pantone-porsche-911-turbo-3-6-964",
+    "sourceTitle": "Hot Wheels 2026 Silver Series Pantone Porsche 911 Turbo 3.6 (964)",
+    "sourceConditionNotes": "Limit 2 Per Customer Online Only If you place multiple orders Even from different profiles, All Orders will be cancelled - No Exceptions. 1/64 Scale SKU: JKY56 Cards are Curved/Wavy",
+    "sourceImages": [
+      {
+        "sourceFile": "9810388844803-55674131087619-38632a796697e32a.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5926_cc40e810-a12d-4c3a-8f69-3caf47f78011.jpg?v=1794853487",
+        "sha256": "2e9b2c1cd5d8d922711681c3d2066ee9e75c932f178c353f15beef52b6f28281",
+        "output": "/storefront/media/hw2-9810388844803-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9810387173635",
+    "name": "SRT Viper GTS-R — Pantone",
+    "brand": "Hot Wheels",
+    "sku": "JKY58",
+    "category": "American Muscle",
+    "scale": "1:64",
+    "priceCents": 600,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9810387173635",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-silver-series-pantone-srt-viper-gts-r",
+    "sourceTitle": "Hot Wheels 2026 Silver Series Pantone SRT Viper GTS-R",
+    "sourceConditionNotes": "Limit 2 Per Customer Online Only If you place multiple orders Even from different profiles, All Orders will be cancelled - No Exceptions. 1/64 Scale SKU: JKY58 Cards are Curved/Wavy",
+    "sourceImages": [
+      {
+        "sourceFile": "9810387173635-55674130989315-c8eb52b918cb8105.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5924_7a768081-c574-4aef-84fd-d1e4a6e22901.jpg?v=1794853488",
+        "sha256": "d7887e3d1d9853947af6a938eb8664451e048e29928689b538eaa3dcee61d269",
+        "output": "/storefront/media/hw2-9810387173635-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9810381537539",
+    "name": "1964 Corvette Sting Ray — Pantone",
+    "brand": "Hot Wheels",
+    "sku": "JKY55",
+    "category": "American Muscle",
+    "scale": "1:64",
+    "priceCents": 500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9810381537539",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-silver-series-pantone-64-corvette-sting-ray",
+    "sourceTitle": "Hot Wheels 2026 Silver Series Pantone ’64 Corvette Sting Ray",
+    "sourceConditionNotes": "1/64 Scale SKU: JKY55 Cards are Curved/Wavy",
+    "sourceImages": [
+      {
+        "sourceFile": "9810381537539-55674130891011-ad6e5ba2a00e8bd0.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5922_4476b307-35b4-4231-acd9-35c936b99022.jpg?v=1794853487",
+        "sha256": "8b70c275e4fb06410bb513e6b26de87f86f68b099257e1cd26575b5bc248e557",
+        "output": "/storefront/media/hw2-9810381537539-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9491733938435",
+    "name": "Nissan Laurel 2000 SGX — 2021 Collector Edition",
+    "brand": "Hot Wheels",
+    "sku": "GWL86",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 2500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9491733938435",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2021-dollar-general-mail-in-nissan-laurel-2000-sgx",
+    "sourceTitle": "Hot Wheels 2021 Kroger Mail-in Nissan Laurel 2000 SGX",
+    "sourceConditionNotes": "1/64 Scale SKU: GWL86",
+    "sourceImages": [
+      {
+        "sourceFile": "9491733938435-52594099421443-8dbb0c0dd4b5342c.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/3FD8DBF4-F1A4-492E-B3AD-D571B3E12971.jpg?v=1781802913",
+        "sha256": "85fc617092bc31094e200e9125bac69ec221e40582abe192b709577060878b5a",
+        "output": "/storefront/media/hw2-9491733938435-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9467961016579",
+    "name": "1970 Dodge Charger R/T — Fast & Furious 25th Anniversary",
+    "brand": "Hot Wheels",
+    "sku": "JHW74",
+    "category": "Screen Cars",
+    "scale": "1:64",
+    "priceCents": 3000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9467961016579",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-fast-furious-25th-anniversary-case-q-70-dodge-charger-r-t",
+    "sourceTitle": "Hot Wheels 2026 Fast & Furious 25th Anniversary Case Q ’70 Dodge Charger R/T",
+    "sourceConditionNotes": "Limit 1 Per Customer Online Only If you place multiple orders Even from different profiles, All Orders will be cancelled - No Exceptions. 1/64 Scale SKU: JHW74",
+    "sourceImages": [
+      {
+        "sourceFile": "9467961016579-51966541857027-a69a4790cee3f353.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_1007.jpg?v=1780501815",
+        "sha256": "514027f2a4d2505745f6ee8ced44f3402a7fa838f91ff087d83fbaa5a8c67cd4",
+        "output": "/storefront/media/hw2-9467961016579-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-8815211774211",
+    "name": "Nismo GT-R LM (BCNR33) — Premium 1:43",
+    "brand": "Hot Wheels",
+    "sku": "HWT02",
+    "category": "Motorsport",
+    "scale": "1:43",
+    "priceCents": 2500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "8815211774211",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2024-premium-1-43-scale-case-f-nismo-gt-r-lm-bcnr33",
+    "sourceTitle": "Hot Wheels 2024 Premium 1:43 Scale Case F Nismo GT-R LM (BCNR33)",
+    "sourceConditionNotes": "Limit 1 Per Customer 1:43 Scale SKU: HWT02",
+    "sourceImages": [
+      {
+        "sourceFile": "8815211774211-45138463817987-3b5f4557e550fd92.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5734.jpg?v=1731366397",
+        "sha256": "08876b5aafc7429360ad5774591809de26aba240bff5a319c579600cc2cb7bd5",
+        "output": "/storefront/media/hw2-8815211774211-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9179786969347",
+    "name": "Nissan Fairlady Z — Pantone",
+    "brand": "Hot Wheels",
+    "sku": "JKY52",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 300,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9179786969347",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-silver-series-pantone-nissan-fairlady",
+    "sourceTitle": "Hot Wheels 2026 Silver Series Pantone Nissan Fairlady",
+    "sourceConditionNotes": "1/64 Scale SKU: JKY52 Cards are Curved/Wavy",
+    "sourceImages": [
+      {
+        "sourceFile": "9179786969347-49200830906627-83c96a86274479d9.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_2616.jpg?v=1763665592",
+        "sha256": "3d635bc3285098532b5a37f85b578310020c0692c165ff9ecc285b10a6f0bf5c",
+        "output": "/storefront/media/hw2-9179786969347-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9150228791555",
+    "name": "1994 Nissan Primera — Boulevard #135",
+    "brand": "Hot Wheels",
+    "sku": "JBL31",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 1200,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9150228791555",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2025-boulevard-94-nissan-primera-135",
+    "sourceTitle": "Hot Wheels 2025 Boulevard '94 Nissan Primera #135",
+    "sourceConditionNotes": "1/64 Scale SKU: JBL31 International Stickers on the Back of the Card backs",
+    "sourceImages": [
+      {
+        "sourceFile": "9150228791555-48985792643331-46c3bf8d58e05a7a.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_1824.jpg?v=1761588013",
+        "sha256": "86bdde3c71b1a88c1dab41190bbcf06a62946cf0d92313b4cb9063abc8a0a958",
+        "output": "/storefront/media/hw2-9150228791555-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9224886255875",
+    "name": "George Russell Mercedes-AMG Petronas #63 — Formula 1",
+    "brand": "Hot Wheels",
+    "sku": "JKD80",
+    "category": "Formula 1",
+    "scale": "1:64",
+    "priceCents": 600,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9224886255875",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2025-formula-1-race-team-george-russell-mercedes-amg-petronas-formula-one-team-63",
+    "sourceTitle": "Hot Wheels 2025 Formula 1 F1 Race Team George Russell Mercedes AMG Petronas Team #63",
+    "sourceConditionNotes": "1/64 Scale SKU: JKD80 Order Must Be Placed Online",
+    "sourceImages": [
+      {
+        "sourceFile": "9224886255875-49485384253699-b9c5f98a6b6e2309.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_3188.jpg?v=1766441097",
+        "sha256": "726f2f721ea11e868d6cafb6c8f6f3367f5d210b0f38bb13a795e1f3990307ab",
+        "output": "/storefront/media/hw2-9224886255875-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9734215467267",
+    "name": "1985 Pontiac J2000 — RLC",
+    "brand": "Hot Wheels",
+    "sku": "JJY71",
+    "category": "RLC & Elite 64",
+    "scale": "1:64",
+    "priceCents": 4500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9734215467267",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-rlc-exclusive-1985-pontiac-j2000",
+    "sourceTitle": "Hot Wheels 2026 RLC Exclusive 1985 Pontiac J2000",
+    "sourceConditionNotes": "1/64 Scale SKU: JJY71",
+    "sourceImages": [
+      {
+        "sourceFile": "9734215467267-54903851909379-a0f48231abbd47b9.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/40B4D9B3-925B-4DE2-ABDF-8573B2096D8B.jpg?v=1792163686",
+        "sha256": "4c24c043b64d8b50c03ffa165cb802087eefcb40b2ba6127b3f8b7c01190d3cc",
+        "output": "/storefront/media/hw2-9734215467267-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9311017861379",
+    "name": "1975 BMW 3.0 CSL Race — Elite 64",
+    "brand": "Hot Wheels",
+    "sku": "JCP42",
+    "category": "RLC & Elite 64",
+    "scale": "1:64",
+    "priceCents": 1500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9311017861379",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2025-rlc-exclusive-elite-64-1975-bmw-3-0-csl-race",
+    "sourceTitle": "Hot Wheels 2025 RLC Exclusive Elite 64 1975 BMW 3.0 CSL Race",
+    "sourceConditionNotes": "1/64 Scale SKU: JCP42",
+    "sourceImages": [
+      {
+        "sourceFile": "9311017861379-50106079772931-450e069e1d12afb4.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_4015.jpg?v=1771339507",
+        "sha256": "6e5656949c657e2a37e0492b7cce0fac3da191445f52970a1b7fe9e5d0b7c565",
+        "output": "/storefront/media/hw2-9311017861379-0.webp"
+      },
+      {
+        "sourceFile": "9311017861379-50106079707395-2f57b77dfb0c74d6.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_4014_1712cea9-7afb-48a3-8d6a-7f927cd3d905.jpg?v=1771339507",
+        "sha256": "dafc8890f1a9966943eff8cce9b830454fa6ef990dd38799d6fb838221fb5ccf",
+        "output": "/storefront/media/hw2-9311017861379-1.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9658471514371",
+    "name": "Enzo Ferrari — Boulevard #156",
+    "brand": "Hot Wheels",
+    "sku": "JHW22",
+    "category": "European Icons",
+    "scale": "1:64",
+    "priceCents": 1500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9658471514371",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-boulevard-enzo-ferrari-156",
+    "sourceTitle": "Hot Wheels 2026 Boulevard Enzo Ferrari #156",
+    "sourceConditionNotes": "Limit 30 Per Customer Online Only If you place multiple orders Even from different profiles, All Orders will be cancelled - No Exceptions. 1/64 Scale SKU: JHW22",
+    "sourceImages": [
+      {
+        "sourceFile": "9658471514371-54500790206723-d2dd7dc69c0533f1.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/85BA9E4A-9BD4-4098-8C3C-BE7A7CE6E3DB.jpg?v=1789586870",
+        "sha256": "f7d41464f3e2bd29bd95fec8f1732d000d8a620d8dd68ac515a15cecfbd3071e",
+        "output": "/storefront/media/hw2-9658471514371-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9496699044099",
+    "name": "2021 Toyota GR Supra — Boulevard #155",
+    "brand": "Hot Wheels",
+    "sku": "JHW34",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 1000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9496699044099",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-boulevard-2021-toyota-gr-supra-155",
+    "sourceTitle": "Hot Wheels 2026 Boulevard 2021 Toyota GR Supra #155",
+    "sourceConditionNotes": "1/64 Scale SKU: JHW34 International Stickers on the Back of the Card backs",
+    "sourceImages": [
+      {
+        "sourceFile": "9496699044099-53194993533187-0fd666da040ba57e.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/1D0F32F0-FA98-41D3-9C46-EE329CB41D30.jpg?v=1783526040",
+        "sha256": "89ad5d604b0fbabb0709d5b10482123e2cfed95b1f91a931732ca252164a4e7d",
+        "output": "/storefront/media/hw2-9496699044099-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-8918211428611",
+    "name": "1971 Datsun 510 — Door Slammers",
+    "brand": "Hot Wheels",
+    "sku": "GJP77-Single",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 2000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "8918211428611",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2019-car-culture-door-slammers-71-datsun-510",
+    "sourceTitle": "Hot Wheels 2019 Car Culture Door Slammers '71 Datsun 510",
+    "sourceConditionNotes": "1/64 Scale SKU: GJP77",
+    "sourceImages": [
+      {
+        "sourceFile": "8918211428611-46395674886403-58fab087b5b0743b.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_7028.jpg?v=1740168779",
+        "sha256": "fa4ac4f715c057d87a746f3d0ed3b7da60d45e7f88a579a16cfe9ea82009311a",
+        "output": "/storefront/media/hw2-8918211428611-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9061374361859",
+    "name": "1988 Mercedes Unimog U1300 — Wild Terrain",
+    "brand": "Hot Wheels",
+    "sku": "GJP90",
+    "category": "Trucks & Off-Road",
+    "scale": "1:64",
+    "priceCents": 1000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9061374361859",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2020-car-culture-wild-terrain-88-mercedes-unimog-u1300",
+    "sourceTitle": "Hot Wheels 2020 Car Culture Wild Terrain '88 Mercedes Unimog U1300",
+    "sourceConditionNotes": "1/64 Scale SKU: GJP90",
+    "sourceImages": [
+      {
+        "sourceFile": "9061374361859-48427527143683-0b3db2bfc5b2a889.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_0110.jpg?v=1755885714",
+        "sha256": "eb6ca16315a6e3b8ebc095eaff5eadc186b84a56f14a904631339a63a47a7b74",
+        "output": "/storefront/media/hw2-9061374361859-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9179800043779",
+    "name": "Kool Kombi — Pantone",
+    "brand": "Hot Wheels",
+    "sku": "JKY49",
+    "category": "Volkswagen",
+    "scale": "1:64",
+    "priceCents": 600,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9179800043779",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-silver-series-pantone-kool-kombi",
+    "sourceTitle": "Hot Wheels 2026 Silver Series Pantone Kool Kombi",
+    "sourceConditionNotes": "1/64 Scale SKU: JKY49 Cards are Curved/Wavy",
+    "sourceImages": [
+      {
+        "sourceFile": "9179800043779-49200831201539-069923680aba7891.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_2614.jpg?v=1763665597",
+        "sha256": "d46d6ed732011709488b086ede481c3d103d8bb5ac690c5e55ddd3988e93243a",
+        "output": "/storefront/media/hw2-9179800043779-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-7740438282499",
+    "name": "Audi S4 Quattro — Deutschland Design",
+    "brand": "Hot Wheels",
+    "sku": "HCJ95",
+    "category": "European Icons",
+    "scale": "1:64",
+    "priceCents": 1000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "7740438282499",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2022-car-culture-deutschland-design-audi-s4-quattro",
+    "sourceTitle": "Hot Wheels 2022 Car Culture Deutschland Design Audi S4 Quattro",
+    "sourceConditionNotes": "1/64 Scale SKU: HCJ95",
+    "sourceImages": [
+      {
+        "sourceFile": "7740438282499-38264473223427-7ed002fc137edc76.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/products/FC4E5F90-B67D-475D-B71D-B7A59A7A96EB.jpg?v=1656523227",
+        "sha256": "817dd6ef5e9e54dfef8c239a81e50f9b2b0f742d89211ddb32152a9a0134f042",
+        "output": "/storefront/media/hw2-7740438282499-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-7616980484355",
+    "name": "Tesla Roadster — American Scene",
+    "brand": "Hot Wheels",
+    "sku": "HCK02",
+    "category": "Modern Classics",
+    "scale": "1:64",
+    "priceCents": 1000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "7616980484355",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2022-hot-wheels-car-culture-american-scene-tesla-roadster",
+    "sourceTitle": "Hot Wheels 2022 Car Culture American Scene Tesla Roadster",
+    "sourceConditionNotes": "1/64 Scale SKU: HCK02",
+    "sourceImages": [
+      {
+        "sourceFile": "7616980484355-37193261875459-4affb4ec534eb4ec.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/products/5331C0CD-68FC-4122-9458-C73B7DF92017.jpg?v=1646684615",
+        "sha256": "a024dcd84a94e93d9dff3e5bb7dd6f031029435a21c3fa0ab78ebe24b4200889",
+        "output": "/storefront/media/hw2-7616980484355-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-8939220041987",
+    "name": "Ford Super De Luxe — Back to the Future",
+    "brand": "Hot Wheels",
+    "sku": "JBL82",
+    "category": "Screen Cars",
+    "scale": "1:64",
+    "priceCents": 600,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "8939220041987",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2025-pop-culture-case-j-back-to-the-future-ford-super-de-luxe",
+    "sourceTitle": "Hot Wheels 2025 Pop Culture Case J Back to the Future Ford Super De Luxe",
+    "sourceConditionNotes": "1/64 Scale SKU: JBL82",
+    "sourceImages": [
+      {
+        "sourceFile": "8939220041987-46717856186627-86dcb543ba6758d3.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_7653.jpg?v=1742490260",
+        "sha256": "6607afe2eedc2f46a74c36b92fd773ab14fb7eecc9481d41db269d649321a539",
+        "output": "/storefront/media/hw2-8939220041987-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-8939216929027",
+    "name": "1979 Dodge Ram Van — Old School",
+    "brand": "Hot Wheels",
+    "sku": "HVJ38",
+    "category": "Screen Cars",
+    "scale": "1:64",
+    "priceCents": 500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "8939216929027",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2025-pop-culture-case-j-old-school-1979-dodge-ram-van",
+    "sourceTitle": "Hot Wheels 2025 Pop Culture Case J Old School 1979 Dodge Ram Van",
+    "sourceConditionNotes": "1/64 Scale SKU: HVJ38",
+    "sourceImages": [
+      {
+        "sourceFile": "8939216929027-46717855465731-e03e5e092563254c.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_7652.jpg?v=1779876056",
+        "sha256": "f635ff2c65f6244a1d2d46edb4225503fbe7c5162ac25616ef8c196c4251da45",
+        "output": "/storefront/media/hw2-8939216929027-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9616534307075",
+    "name": "1985 Audi Sport Quattro S1 — RLC",
+    "brand": "Hot Wheels",
+    "sku": "JJY70",
+    "category": "RLC & Elite 64",
+    "scale": "1:64",
+    "priceCents": 4000,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9616534307075",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-rlc-exclusive-1985-audi-sport-quattro-s1",
+    "sourceTitle": "Hot Wheels 2026 RLC Exclusive 1985 Audi Sport Quattro S1",
+    "sourceConditionNotes": "1/64 Scale SKU: JJY70",
+    "sourceImages": [
+      {
+        "sourceFile": "9616534307075-54291817890051-af2ddba3942e8eac.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/30D8A1C4-2550-494C-AEB6-EB20BBD403CA.jpg?v=1787946859",
+        "sha256": "bf7d8f1c1d29be1b54d5a68a97ae8e89b560bcdfd1e5a77a1be480efe98635d9",
+        "output": "/storefront/media/hw2-9616534307075-0.webp"
+      },
+      {
+        "sourceFile": "9616534307075-54291817857283-867edbca14916c38.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/8F0D9EA6-264F-4C8A-AFAB-34D7427CDAB6.jpg?v=1787946858",
+        "sha256": "d4bc0e437ae933340f8700fc49351496e2c0a13281092f7d661343690738ff08",
+        "output": "/storefront/media/hw2-9616534307075-1.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-8253957472515",
+    "name": "Porsche 935 — Boulevard #87",
+    "brand": "Hot Wheels",
+    "sku": "HKF36-Single",
+    "category": "Motorsport",
+    "scale": "1:64",
+    "priceCents": 1500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "8253957472515",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2023-boulevard-porsche-935-87",
+    "sourceTitle": "Hot Wheels 2023 Boulevard Porsche 935 #87",
+    "sourceConditionNotes": "1/64 Scale SKU: HKF36",
+    "sourceImages": [
+      {
+        "sourceFile": "8253957472515-41903881191683-50e82047f3ed43a1.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/FullSizeRender_0ed4b3c6-a6e8-4326-8a58-ceb6f71f8776.jpg?v=1703796916",
+        "sha256": "52aeae1e18f2cfeb3293f9eaef82b071287d96b5378985b888313d00f903e53a",
+        "output": "/storefront/media/hw2-8253957472515-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-5821160784026",
+    "name": "2003 Honda NSX Type-R — Quick Shifters",
+    "brand": "Hot Wheels",
+    "sku": "GJR80",
+    "category": "JDM",
+    "scale": "1:64",
+    "priceCents": 1500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "5821160784026",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2020-premium-fast-furious-quick-shifters-2003-honda-nsx-type-r",
+    "sourceTitle": "Hot Wheels 2020 Premium Fast & Furious Quick Shifters 2003 Honda NSX Type-R",
+    "sourceConditionNotes": "1/64 Scale SKU: GJR80",
+    "sourceImages": [
+      {
+        "sourceFile": "5821160784026-19538330517658-83b3eefe05baed32.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/products/0DC5AF2C-ED1A-4C96-8210-7DE531D72018.jpg?v=1602256105",
+        "sha256": "123b5474c3b78df6bed00226d9ea336eafda2fd00b80519dbe0fbb98261692cd",
+        "output": "/storefront/media/hw2-5821160784026-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9529508659459",
+    "name": "1967 Jeepster Commando — Boulevard #154",
+    "brand": "Hot Wheels",
+    "sku": "JHW29",
+    "category": "Trucks & Off-Road",
+    "scale": "1:64",
+    "priceCents": 800,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9529508659459",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-boulevard-67-jeepster-commando-154",
+    "sourceTitle": "Hot Wheels 2026 Boulevard ’67 Jeepster Commando #154",
+    "sourceConditionNotes": "1/64 Scale SKU: JHW29 International Stickers on the Back of the Card backs",
+    "sourceImages": [
+      {
+        "sourceFile": "9529508659459-53194993500419-cf861fd7dee251f1.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/72A2F50D-C76B-4840-9D7B-31A14DECC9A1.jpg?v=1783526040",
+        "sha256": "03c1ba4873566fc49f3c15ea48e41d637a53f9ad45f1feaec8f9dfd5e21f87f8",
+        "output": "/storefront/media/hw2-9529508659459-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9651570573571",
+    "name": "2024 Toyota Land Cruiser — Forza Horizon 6",
+    "brand": "Hot Wheels",
+    "sku": "JHX02",
+    "category": "Trucks & Off-Road",
+    "scale": "1:64",
+    "priceCents": 500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9651570573571",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-pop-culture-case-t-horizon-6-24-toyota-land-cruiser",
+    "sourceTitle": "Hot Wheels 2026 Pop Culture Case T Forza Horizon 6 '24 Toyota Land Cruiser",
+    "sourceConditionNotes": "1/64 Scale SKU: JHX02",
+    "sourceImages": [
+      {
+        "sourceFile": "9651570573571-54480890888451-05bebb3dde97d896.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/650AA45C-476A-4332-A083-BE53323CA870.jpg?v=1789412407",
+        "sha256": "054df1b896d6300bb4fd1ca8c2e7ea80b96c2610b36a461196f3d484199a2096",
+        "output": "/storefront/media/hw2-9651570573571-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9651548782851",
+    "name": "Lotus Esprit Turbo — For Your Eyes Only",
+    "brand": "Hot Wheels",
+    "sku": "JHW84",
+    "category": "Screen Cars",
+    "scale": "1:64",
+    "priceCents": 800,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9651548782851",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-pop-culture-case-t-007-for-your-eyes-only-lotus-esprit-turbo",
+    "sourceTitle": "Hot Wheels 2026 Pop Culture Case T 007: For Your Eyes Only Lotus Esprit Turbo",
+    "sourceConditionNotes": "1/64 Scale SKU: JHW84",
+    "sourceImages": [
+      {
+        "sourceFile": "9651548782851-54480890921219-ca2e272d5b996f3e.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/CEF6CF82-387B-4B28-B72D-3B785AEF09DC.jpg?v=1789412407",
+        "sha256": "9bcc60941297c40edc2245a13322ef501c0cfa9d02855877902db89eda6522f9",
+        "output": "/storefront/media/hw2-9651548782851-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
+  },
+  {
+    "id": "hw2-9220161962243",
+    "name": "Lancia Delta S4 — Thrill Climbers",
+    "brand": "Hot Wheels",
+    "sku": "JKF01",
+    "category": "Motorsport",
+    "scale": "1:64",
+    "priceCents": 500,
+    "priceBasis": "Illustrative USD demo price based on the supplied catalog snapshot; not a current market valuation.",
+    "sourceCatalog": "C:/WebsiteProject/HOTWHEELS 2/app/assets/products/catalogue.json",
+    "sourceProductId": "9220161962243",
+    "sourceProductUrl": "https://www.jcardiecast.com/products/hot-wheels-2026-car-culture-thrill-climbers-lancia-delta-s4",
+    "sourceTitle": "Hot Wheels 2026 Car Culture Thrill Climbers Lancia Delta S4",
+    "sourceConditionNotes": "1/64 Scale SKU: JKF01",
+    "sourceImages": [
+      {
+        "sourceFile": "9220161962243-49460066844931-e73ac41c1e4f39d7.png",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_3629.jpg?v=1766102904",
+        "sha256": "84cff999a7c55a792b8465737834114b9e267768e99f2f0556b6075d4bce59c9",
+        "output": "/storefront/media/hw2-9220161962243-0.webp"
+      }
+    ],
+    "descriptionBasis": "Original description written for Tim’s demonstration from the supplied title, scale and visually reviewed product photographs."
   }
 ]

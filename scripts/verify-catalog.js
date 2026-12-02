@@ -35,7 +35,8 @@ const app=require('../server');
   }
  }
  await page.goto(base+'/collections?category=Formula%201');await page.locator('#products .product-card').first().waitFor();
- if(await page.locator('#products .product-card').count()!==4)throw Error('Formula 1 category link');
+ const expectedFormula=(await page.evaluate(async()=>await (await fetch('/api/catalog')).json())).products.filter(p=>p.category==='Formula 1').length;
+ if(await page.locator('#products .product-card').count()!==expectedFormula)throw Error('Formula 1 category link');
  await page.goto(base+'/product?id=copo-camaro');await page.locator('[data-add]').click();
  await page.goto(base+'/checkout');await page.locator('#review-quote').click();
  await page.waitForFunction(()=>document.querySelector('#quote-result')?.textContent.includes('Total before tax: $12.94'));

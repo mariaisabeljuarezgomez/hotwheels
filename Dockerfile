@@ -4,6 +4,7 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 COPY server.js ./
 COPY lib ./lib
+COPY data/catalog-releases ./data/catalog-releases
 COPY admin ./admin
 COPY storefront ./storefront
 COPY HOT_WHEELS_IMAGES ./HOT_WHEELS_IMAGES
