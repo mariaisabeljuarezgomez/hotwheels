@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
+    "preview": "node scripts/start-local.js",
     "test": "node --test tests/*.test.js",
     "check": "node --check server.js && node --check lib/garage-store.js && node --check lib/admin-api.js && node --check admin/admin.js && node --check storefront/app.js",
     "test:browser": "node scripts/verify-showroom.js",

@@ -1,1 +1,1 @@
-/* System fonts keep the showroom self-contained: no third-party font tracking. */
+@font-face{font-family:"Barlow Condensed";src:url("/storefront/media/barlow-condensed-bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}

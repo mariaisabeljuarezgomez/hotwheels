@@ -13,6 +13,8 @@ npm start
 
 Open http://localhost:3000, or set PORT to an unused port. No database, account or payment credentials are needed. The existing Railway service follows master and uses `/health`.
 
+For the private local review, run `npm run preview` and open http://127.0.0.1:56567. It listens on this computer only, stores edits in ignored `.runtime/`, and creates private first-owner instructions in `.runtime/local-admin-access.md`. The owner chooses their own credentials. Local accounts and edits are separate from the public Railway store. Start only one copy against this data folder.
+
 ## Included
 
 - Responsive collector showroom, searchable/filterable/sortable catalog and 67 sample listings: 64 vehicles (63 Hot Wheels, one GreenLight) and three collector essentials.
@@ -84,3 +86,11 @@ If an owner forgets a password, use the private recovery code on the recovery sc
 ### Verification
 
 `npm test` covers authorization, CSRF, draft privacy, stale revisions, publishing, archive/trash recovery, upload rejection/optimization, ZIP backup/restore, team permissions, session revocation and persistence. `npm run test:admin` exercises the browser interface and phone layouts against isolated local data, never the customer’s live inventory. The public regression suites use published content.
+
+## Hallmark storefront polish
+
+The local design pass preserves the dark/orange/ivory brand, original showroom composition, product data and functional destinations. It adds self-hosted Barlow Condensed display type, consistent color tokens, readable metadata, larger touch controls, immediate keyboard-focus rings, plain section headings and a poster for the optional film. The font is distributed under its included `storefront/media/barlow-condensed-OFL.txt` license; no third-party font requests are made.
+
+Hallmark’s source/render checks cover the home page and interactive catalog/detail views, with before/after inventory checks. Complete product names retain natural wrapping; that exception is recorded in the stylesheet stamp. Existing layout/spacing notes are retained at polish depth. Orange coverage warnings describe the preserved announcement bar and primary action. Browser tests separately verify the catalog, footer routes, accessibility and administrator flows.
+
+Current December update is retained locally at the owner’s request. The 30-product source expansion was merged before Railway reported an expired trial, but has not reached the public site. Hallmark changes are kept on the local design branch. Resume publication only when the owner requests it and hosting access is ready; do not claim that GitHub source alone updated the mounted live store.
