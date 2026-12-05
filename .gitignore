@@ -174,3 +174,5 @@ PRIVATE_SITE_OPERATIONS.md
 .qa/
 
 .runtime/
+
+**/.hallmark/
