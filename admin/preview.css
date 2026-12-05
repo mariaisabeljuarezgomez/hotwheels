@@ -1,0 +1,21 @@
+:root {
+  --ink:#11151a;
+  --paper:#f8f2e7;
+  --panel:#202831;
+  --muted:#bec6d0;
+  --line:#4c5968;
+  --accent:#ffab76;
+  --admin-raised:#293440;
+  --admin-header:#181e25;
+  --admin-font:"Segoe UI",Arial,sans-serif;
+}
+body {background:var(--ink);color:var(--paper);font-family:var(--admin-font);}
+.admin-side {background:var(--admin-header);}
+.admin-panel,.auth-box,.metric,.page-tile {background:var(--panel);border-radius:18px;}
+.admin-side nav button,.admin-side nav button.active,.admin-side nav button:hover {border-radius:999px;}
+.admin-side nav button.active,.admin-side nav button:hover {background:var(--admin-raised);}
+.small-button,.side-bottom button,.button {border-radius:999px;}
+.admin-main .button:not(.secondary),.auth-box .button:not(.secondary) {background:var(--accent);color:var(--ink);}
+.admin-main :is(button,a,input,select,textarea):focus-visible,.auth-box :is(button,a,input):focus-visible {
+  outline:2px solid var(--accent);outline-offset:3px;
+}
